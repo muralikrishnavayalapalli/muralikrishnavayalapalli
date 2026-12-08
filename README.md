@@ -194,12 +194,18 @@ AWS cloud/DevOps internship. Capstone: [**CertGuard**](https://github.com/murali
 
 ## 🎓 Education & Certifications
 
-| | |
-|---|---|
-| 🏫 **B.Tech, Computer Science & Engineering** | RGUKT Srikakulam · 2022–2026 · CGPA **8.79** |
-| 🏫 **Pre-University Course (PUC)** | RGUKT Srikakulam · 2020–2022 · CGPA **9.66** |
-| 📜 **NPTEL Cloud Computing** | Certified |
-| 📜 **TCS NQT** | Cleared |
+| Credential | Issuer | Verification |
+|---|---|---|
+| **Microsoft Azure AI Essentials Professional Certificate** | Microsoft and LinkedIn | [View certificate](https://www.linkedin.com/learning/certificates/08b7b80547826fc1c3c58791654e246d77925c2c83202cf73a66026b7b7dabe4) |
+| **Docker Foundations Professional Certificate** | Docker | [View certificate](https://www.linkedin.com/learning/certificates/d90edfebd962e2d8968ff9e2fd6b998261b0e93fcf6e9b45a9ddf785395e1619) |
+| **Python Object-Oriented Programming** *(course certificate)* | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/86a92dafb8d4132a1fb76ecd25335db1324017173c067f2f4233b796b1497382) |
+| **NPTEL Cloud Computing** | NPTEL | Certified |
+| **TCS NQT** | TCS | Cleared |
+
+| Education | Institution | Details |
+|---|---|---|
+| **B.Tech, Computer Science & Engineering** | RGUKT Srikakulam | 2022–2026 · CGPA **8.79** |
+| **Pre-University Course (PUC)** | RGUKT Srikakulam | 2020–2022 · CGPA **9.66** |
 
 ---
 
