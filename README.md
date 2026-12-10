@@ -77,6 +77,7 @@ My work sits where **backend engineering meets applied AI**: agentic RAG, voice 
 ![AWS RDS](https://img.shields.io/badge/AWS_RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
 ![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF4F8B?style=for-the-badge&logo=amazonsqs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -198,6 +199,7 @@ AWS cloud/DevOps internship. Capstone: [**CertGuard**](https://github.com/murali
 |---|---|---|
 | **Microsoft Azure AI Essentials Professional Certificate** | Microsoft and LinkedIn | [View certificate](https://www.linkedin.com/learning/certificates/08b7b80547826fc1c3c58791654e246d77925c2c83202cf73a66026b7b7dabe4) |
 | **Docker Foundations Professional Certificate** | Docker | [View certificate](https://www.linkedin.com/learning/certificates/d90edfebd962e2d8968ff9e2fd6b998261b0e93fcf6e9b45a9ddf785395e1619) |
+| **Kubernetes Step-by-Step by Pearson** *(course certificate)* | LinkedIn Learning · Pearson | [View certificate](https://www.linkedin.com/learning/certificates/74bdebacde841145af028934e35b18efc31e9c9bb71ffbd45143040f1ca14980) |
 | **Python Object-Oriented Programming** *(course certificate)* | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/86a92dafb8d4132a1fb76ecd25335db1324017173c067f2f4233b796b1497382) |
 | **NPTEL Elite Certification — Cloud Computing** | NPTEL, IIT Kharagpur | Jan–Apr 2026 · 12 weeks · **Elite · 72%** · [Verify certificate](https://nptel.ac.in/noc/E_Certificate/NOC26CS55S328590741704828959) |
 | **TCS NQT** | TCS | Cleared |
@@ -235,6 +237,6 @@ AWS cloud/DevOps internship. Capstone: [**CertGuard**](https://github.com/murali
 
 ![Profile Views](https://komarev.com/ghpvc/?username=muralikrishna1729&style=for-the-badge&color=2E9EF7)
 
-<sub>Last updated: October 2026</sub>
+<sub>Last updated: December 2026</sub>
 
 </div>
