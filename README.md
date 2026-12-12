@@ -197,12 +197,12 @@ AWS cloud/DevOps internship. Capstone: [**CertGuard**](https://github.com/murali
 
 | Credential | Issuer | Verification |
 |---|---|---|
-| **Career Essentials in GitHub Professional Certificate** | GitHub | [View certificate](https://www.linkedin.com/learning/certificates/21d159eaa0e4c6db10630f34de070fdb0fa4e4a2a00996d1af705be81b57dbdc) |
-| **OpenEDG Python Institute: Programming with Python Professional Certificate** | OpenEDG Python Institute | [View certificate](https://www.linkedin.com/learning/certificates/803cfc9ace4f42c45884b2f0bf817730c618a1d1feff4e601ff71c7989cedd05) |
-| **Building AI Products: Prototyping Essentials Professional Certificate** | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/3ca21a73fc488ae4b42dad3087173c8455cc5dc49d11b27406968eb7770c4dd9) |
 | **Microsoft Azure AI Essentials Professional Certificate** | Microsoft and LinkedIn | [View certificate](https://www.linkedin.com/learning/certificates/08b7b80547826fc1c3c58791654e246d77925c2c83202cf73a66026b7b7dabe4) |
+| **Building AI Products: Prototyping Essentials Professional Certificate** | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/3ca21a73fc488ae4b42dad3087173c8455cc5dc49d11b27406968eb7770c4dd9) |
 | **Docker Foundations Professional Certificate** | Docker | [View certificate](https://www.linkedin.com/learning/certificates/d90edfebd962e2d8968ff9e2fd6b998261b0e93fcf6e9b45a9ddf785395e1619) |
 | **Kubernetes Step-by-Step by Pearson** *(course certificate)* | LinkedIn Learning · Pearson | [View certificate](https://www.linkedin.com/learning/certificates/74bdebacde841145af028934e35b18efc31e9c9bb71ffbd45143040f1ca14980) |
+| **OpenEDG Python Institute: Programming with Python Professional Certificate** | OpenEDG Python Institute | [View certificate](https://www.linkedin.com/learning/certificates/803cfc9ace4f42c45884b2f0bf817730c618a1d1feff4e601ff71c7989cedd05) |
+| **Career Essentials in GitHub Professional Certificate** | GitHub | [View certificate](https://www.linkedin.com/learning/certificates/21d159eaa0e4c6db10630f34de070fdb0fa4e4a2a00996d1af705be81b57dbdc) |
 | **Python Object-Oriented Programming** *(course certificate)* | LinkedIn Learning | [View certificate](https://www.linkedin.com/learning/certificates/86a92dafb8d4132a1fb76ecd25335db1324017173c067f2f4233b796b1497382) |
 | **NPTEL Elite Certification — Cloud Computing** | NPTEL, IIT Kharagpur | Jan–Apr 2026 · 12 weeks · **Elite · 72%** · [Verify certificate](https://nptel.ac.in/noc/E_Certificate/NOC26CS55S328590741704828959) |
 | **TCS NQT** | TCS | Cleared |
