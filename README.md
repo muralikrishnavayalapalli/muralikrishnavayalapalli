@@ -9,8 +9,9 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vayalapalli-murali-krishna-b15365280)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muralikrishana1729@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Open_to_Work-2EA043?style=for-the-badge)](mailto:muralikrishana1729@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161B3A?style=for-the-badge)](https://muralikrishnavayalapalli.github.io)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muralikrishnavayalapalli1@gmail.com)
+[![Open to Work](https://img.shields.io/badge/Open_to_Work-2EA043?style=for-the-badge)](mailto:muralikrishnavayalapalli1@gmail.com)
 
 </div>
 
@@ -22,11 +23,11 @@ I'm a Computer Science graduate (B.Tech '26, **RGUKT Srikakulam**) who likes bui
 
 My work sits where **backend engineering meets applied AI**: agentic RAG, voice agents, transcription pipelines, and ML services.
 
-- 🔭 **Building now:** [EMI Due Reminder Agent](https://github.com/muralikrishna1729/EMI-Due-Reminder-Agent), a collections-focused agent (FastAPI, PostgreSQL, LangGraph, Groq)
+- 🔭 **Latest project:** [EMI Due Reminder Agent](https://github.com/muralikrishnavayalapalli/EMI-Due-Reminder-Agent), a voice agent that reminds people about a late loan payment ([try it live](https://emi-due-reminder-agent.pages.dev))
 - 🧠 **Exploring:** agentic workflows, hybrid retrieval (dense + BM25 with RRF), LLM evaluation
 - 🌱 **Deepening:** system design, queue-based architectures, production ML
 - 🎯 **Looking for:** Python / Backend / GenAI / Agentic AI / AI-ML Engineer roles and internships
-- 📫 **Reach me:** muralikrishana1729@gmail.com
+- 📫 **Reach me:** muralikrishnavayalapalli1@gmail.com
 
 ---
 
@@ -90,21 +91,47 @@ My work sits where **backend engineering meets applied AI**: agentic RAG, voice 
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [CodeSage](https://github.com/muralikrishna1729/CodeSage)
-Agentic RAG assistant that ingests a GitHub repo and answers questions about the codebase.
+### 📞 [EMI Due Reminder Agent](https://github.com/muralikrishnavayalapalli/EMI-Due-Reminder-Agent)
+Voice agent for a simulated loan reminder call. You play the customer in the browser. **[Live demo](https://emi-due-reminder-agent.pages.dev)**
 
-- LangGraph flow: router → query rewriter → retrieval → grading → web fallback
-- AST-based chunking with tree-sitter (functions, classes, methods)
-- Code embeddings in Qdrant, plus a repo-map chunk for global context
-- Score-threshold shortcut so the LLM grader runs only on ambiguous retrievals
-- LangSmith evaluation
+- Hands-free voice: you can interrupt the agent while it speaks
+- Confirms identity before it mentions the loan
+- The code, not the LLM, checks every date and amount and saves a promise only after a clear yes
+- Call history, a dashboard, and CI with automated tests and evals
 
-`LangGraph` `FastAPI` `Qdrant` `Groq` `Streamlit`
+`FastAPI` `PostgreSQL` `Groq` `Whisper` `React` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎙️ [InterviewPrepGenie](https://github.com/muralikrishna1729/InterviewPrepGenie)
+### 🧠 [CodeSage](https://github.com/muralikrishnavayalapalli/CodeSage)
+Agentic RAG assistant that indexes a public GitHub repo and answers questions about its code. **[Live demo](https://codesage-web.vercel.app)**
+
+- LangGraph flow: router → question rewriter → retrieval → grading, with web search for general questions
+- AST-based chunking with Tree-sitter
+- Hybrid search in Qdrant: Gemini embeddings plus sparse keyword vectors
+- Answers name the files and lines they come from
+
+`LangGraph` `FastAPI` `Qdrant` `Gemini` `Next.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍽️ [Twiggy Genie](https://github.com/muralikrishnavayalapalli/TwiggyGenie)
+Food-ordering agent that works from its own web chat or from any MCP client. **[Live demo](https://twiggygenie-4o2k.onrender.com)**
+
+- Nine MCP tools shared by the chat and external clients
+- Safety rules live in the server code, not in the prompt
+- Shows each tool call, the cart and the live order status
+
+`MCP` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ [InterviewPrepGenie](https://github.com/muralikrishnavayalapalli/InterviewPrepGenie)
 Voice interview simulator with a real-time, WebSocket-based interview flow.
 
 - Backend built from scratch (replaced an earlier Node.js version)
@@ -119,12 +146,12 @@ Voice interview simulator with a real-time, WebSocket-based interview flow.
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 [RAG with RBAC, Guardrails & Monitoring](https://github.com/muralikrishna1729/RAG_RBAC_Guardrails_Monitoring)
+### 🔐 [RAG with RBAC, Guardrails & Monitoring](https://github.com/muralikrishnavayalapalli/RAG_RBAC_Guardrails_Monitoring)
 Multi-role RAG chatbot with access control, safety guardrails, and observability.
 
 - Role-based access via metadata filtering
 - ChromaDB + all-MiniLM-L6-v2 embeddings, Groq LLaMA
-- Ragas evaluation: Faithfulness **0.93**, Answer Relevancy **0.77**
+- Ragas evaluation: Faithfulness **0.87**, Context Precision **0.94**
 - LangSmith tracing
 
 `RAG` `ChromaDB` `Groq` `Ragas` `LangSmith`
@@ -132,7 +159,7 @@ Multi-role RAG chatbot with access control, safety guardrails, and observability
 </td>
 <td width="50%" valign="top">
 
-### 🔐 [CertGuard](https://github.com/muralikrishna1729/CertGuard)
+### 🔐 [CertGuard](https://github.com/muralikrishnavayalapalli/CertGuard)
 Secure certificate generation and verification platform, built in a 5-member team during my APSSDC internship (2 months).
 
 - Bulk certificate generation, each with a QR code anyone can scan to verify it is genuine and untampered
@@ -147,7 +174,7 @@ Secure certificate generation and verification platform, built in a 5-member tea
 <tr>
 <td width="50%" valign="top">
 
-### 🎫 [SmartTicket AI](https://github.com/muralikrishna1729/support-ticket-ai)
+### 🎫 [SmartTicket AI](https://github.com/muralikrishnavayalapalli/support-ticket-ai)
 Multi-output support ticket classifier (category + issue type) with an async cloud backend.
 
 - TF-IDF + LinearSVC with negation-aware features, benchmarked against embedding approaches
@@ -160,7 +187,7 @@ Multi-output support ticket classifier (category + issue type) with an async clo
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [Network Anomaly Detection](https://github.com/muralikrishna1729/Network-Anomaly-Detection)
+### 🛡️ [Network Anomaly Detection](https://github.com/muralikrishnavayalapalli/Network-Anomaly-Detection)
 Network intrusion detection using unsupervised clustering on NSL-KDD.
 
 - DBSCAN-based anomaly detection
@@ -178,9 +205,9 @@ Network intrusion detection using unsupervised clustering on NSL-KDD.
 
 <br/>
 
-- 🔎 [RAG_Agentic_WebSearch](https://github.com/muralikrishna1729/RAG_Agentic_WebSearch): agentic RAG with a web-search fallback
-- 🤝 [Multi-Agent-Systems](https://github.com/muralikrishna1729/Multi-Agent-Systems): multi-agent routing experiments
-- 💬 [SupportGenie-ChatBot](https://github.com/muralikrishna1729/SupportGenie-ChatBot): support chatbot
+- 🔎 [RAG_Agentic_WebSearch](https://github.com/muralikrishnavayalapalli/RAG_Agentic_WebSearch): agentic RAG with a web-search fallback
+- 🤝 [Multi-Agent-Systems](https://github.com/muralikrishnavayalapalli/Multi-Agent-Systems): multi-agent routing experiments
+- 💬 [SupportGenie-ChatBot](https://github.com/muralikrishnavayalapalli/SupportGenie-ChatBot): support chatbot
 
 </details>
 
@@ -188,8 +215,11 @@ Network intrusion detection using unsupervised clustering on NSL-KDD.
 
 ## 💼 Experience
 
+**Artificial Intelligence Intern, QualiPal** · Mar – Dec 2026
+Debugged and changed Python backend components and FastAPI endpoints, refined LLM prompts, and tested AI-generated responses to find inconsistencies and improve quality.
+
 **Intern Trainee, APSSDC** · May – Jul 2025
-AWS cloud/DevOps internship. Capstone: [**CertGuard**](https://github.com/muralikrishna1729/CertGuard), a secure certificate generation and verification platform built in a 5-member team in 2 months. I built bulk certificate generation with QR-based verification, deployed on AWS EC2 with certificates stored in S3.
+AWS cloud/DevOps internship. Capstone: [**CertGuard**](https://github.com/muralikrishnavayalapalli/CertGuard), a secure certificate generation and verification platform built in a 5-member team in 2 months. I built bulk certificate generation with QR-based verification, deployed on AWS EC2 with certificates stored in S3.
 
 ---
 
@@ -222,23 +252,12 @@ AWS cloud/DevOps internship. Capstone: [**CertGuard**](https://github.com/murali
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muralikrishna1729&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muralikrishna1729&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vayalapalli-murali-krishna-b15365280)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muralikrishana1729@gmail.com)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muralikrishnavayalapalli1@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=muralikrishna1729&style=for-the-badge&color=2E9EF7)
+![Profile Views](https://komarev.com/ghpvc/?username=muralikrishnavayalapalli&style=for-the-badge&color=2E9EF7)
 
 <sub>Last updated: December 2026</sub>
 

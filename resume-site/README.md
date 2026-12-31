@@ -19,6 +19,6 @@ A responsive resume page inspired by the design of [Jayaraju Metta's GitHub Page
 Replace `logo/profile-placeholder.svg` with a portrait image and update the image source in `index.html`.
 
 ## Contact
-- Email: muralikrishna1729@gmail.com
+- Email: muralikrishnavayalapalli1@gmail.com
 - LinkedIn: https://www.linkedin.com/in/vayalapalli-murali-krishna-b15365280
 - GitHub: https://github.com/muralikrishna1729
