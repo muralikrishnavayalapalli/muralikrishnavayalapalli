@@ -129,6 +129,7 @@ Food-ordering agent that works from its own web chat or from any MCP client. **[
 `MCP` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic`
 
 </td>
+<td width="50%" valign="top">
 ### 🔐 [RAG with RBAC, Guardrails & Monitoring](https://github.com/muralikrishnavayalapalli/RAG_RBAC_Guardrails_Monitoring)
 Multi-role RAG chatbot with access control, safety guardrails, and observability.
 
