@@ -129,6 +129,18 @@ Food-ordering agent that works from its own web chat or from any MCP client. **[
 `MCP` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic`
 
 </td>
+### 🔐 [RAG with RBAC, Guardrails & Monitoring](https://github.com/muralikrishnavayalapalli/RAG_RBAC_Guardrails_Monitoring)
+Multi-role RAG chatbot with access control, safety guardrails, and observability.
+
+- Role-based access via metadata filtering
+- ChromaDB + all-MiniLM-L6-v2 embeddings, Groq LLaMA
+- Ragas evaluation: Faithfulness **0.87**, Context Precision **0.94**
+- LangSmith tracing
+
+`RAG` `ChromaDB` `Groq` `Ragas` `LangSmith`
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎙️ [InterviewPrepGenie](https://github.com/muralikrishnavayalapalli/InterviewPrepGenie)
@@ -141,20 +153,7 @@ Voice interview simulator with a real-time, WebSocket-based interview flow.
 
 `FastAPI` `WebSocket` `LangGraph` `Celery` `PostgreSQL`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
-### 🔐 [RAG with RBAC, Guardrails & Monitoring](https://github.com/muralikrishnavayalapalli/RAG_RBAC_Guardrails_Monitoring)
-Multi-role RAG chatbot with access control, safety guardrails, and observability.
-
-- Role-based access via metadata filtering
-- ChromaDB + all-MiniLM-L6-v2 embeddings, Groq LLaMA
-- Ragas evaluation: Faithfulness **0.87**, Context Precision **0.94**
-- LangSmith tracing
-
-`RAG` `ChromaDB` `Groq` `Ragas` `LangSmith`
 
 </td>
 <td width="50%" valign="top">
